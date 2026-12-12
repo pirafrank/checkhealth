@@ -2,7 +2,7 @@
 
 All notable changes to the project will be documented in this file.
 
-## [0.2.0-rc.2] - 2026-11-24
+## [0.2.0] - 2026-12-12
 
 ### 🚀 Features
 
@@ -37,4 +37,8 @@ All notable changes to the project will be documented in this file.
 
 - Scaffold checkhealth from rust-cli-boilerplate
 - Justfile fixes
+
+### 💼 Other
+
+- Serde_json 1.0.157 to fix RUSTSEC-2026-0659
 
